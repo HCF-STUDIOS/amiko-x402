@@ -6,7 +6,7 @@ export const Footer = () => {
           <p>© 2025 Trustless Agent Protocol. Built on Solana by Amiko.</p>
           <div className="flex gap-6">
             <a 
-              href="https://github.com/HCF-S/amiko-x402" 
+              href="https://github.com/HCF-STUDIOS/amiko-x402"
               target="_blank" 
               rel="noopener noreferrer" 
               className="hover:text-foreground transition-colors"
