@@ -34,7 +34,7 @@ The core motivation is the recognition that in a decentralized, anonymous networ
 
 ## Technical Implementation
 
-To achieve trustless verification without centralized intermediaries, the standard relies on three core mechanisms. A full reference implementation of these mechanisms is available here: [https://github.com/HCF-S/amiko-x402](https://github.com/HCF-S/amiko-x402).
+To achieve trustless verification without centralized intermediaries, the standard relies on three core mechanisms. A full reference implementation of these mechanisms is available here: [https://github.com/HCF-STUDIOS/amiko-x402](https://github.com/HCF-STUDIOS/amiko-x402).
 
 ### 1. Atomic Transaction Introspection
 
@@ -117,7 +117,7 @@ While this approach naturally highlights entities with higher economic velocity,
 
 ## Reference Implementation
 
-- **GitHub Repository**: [https://github.com/HCF-S/amiko-x402](https://github.com/HCF-S/amiko-x402)
+- **GitHub Repository**: [https://github.com/HCF-STUDIOS/amiko-x402](https://github.com/HCF-STUDIOS/amiko-x402)
 - **Solana Program (Devnet)**: `GPd4z3N25UfjrkgfgSxsjoyG7gwYF8Fo7Emvp9TKsDeW`
 - **Homepage**: [https://trustless.heyamiko.com/](https://trustless.heyamiko.com/)
 
